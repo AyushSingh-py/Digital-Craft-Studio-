@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigitalCraft Studio - Professional Project Solutions</title>
+    <meta name="description" content="Professional web development, graphic design, and content creation services. Transform your ideas into successful realities with our expert team.">
+    <meta name="keywords" content="web development, graphic design, content creation, SEO services, mobile app development, resume builder">
+    <meta property="og:title" content="DigitalCraft Studio - Professional Project Solutions">
+    <meta property="og:description" content="Transform your innovative ideas into successful realities with professional, end-to-end project completion services.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="css1.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="home-page">
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="28" height="28" rx="7" fill="#1a237e"/><path d="M10 10h12v12H10z" fill="#ff6f00"/><circle cx="16" cy="16" r="4" fill="#fff"/></svg>
+                    DigitalCraft Studio
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero">
+      <button id="darkModeToggle" aria-label="Toggle dark mode" style="position:absolute;top:24px;right:32px;z-index:10;background:rgba(0,0,0,0.08);border:none;border-radius:50%;padding:8px 10px;cursor:pointer;font-size:1.3em;transition:background 0.2s;box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+        <span id="darkModeIcon">🌙</span>
+      </button>
+      <div class="container">
+            <div class="hero-content">
+                <div class="hero-attention">
+                    <span class="attention-text">🚀 500+ Projects | 98% Satisfaction</span>
+                </div>
+                <h1>Transform Your Ideas Into Reality</h1>
+                <p>Web, Design & Digital Solutions for Your Success</p>
+                <div class="hero-highlight">
+                    <span class="highlight-text highlight-consultation">Free Consultation</span>
+                    <span class="highlight-text highlight-delivery">Fast Delivery</span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-cta"><span>Get Started</span> <span class="btn-icon"><i class="fas fa-rocket"></i></span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-overview section-padding">
+        <div class="container">
+            <h2>Our Core Services</h2>
+            <p class="section-description">We offer a wide range of solutions to meet your project needs, from concept to completion.</p>
+            <div class="service-grid">
+                <div class="service-item clickable" onclick="window.location.href='services.html#web-development'">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1000&q=80" alt="Web Development">
+                    </div>
+                    <i class="fas fa-code icon-large"></i>
+                    <h3>Web Development</h3>
+                    <p>Building responsive and powerful websites tailored to your business goals.</p>
+                    <div class="service-price">Starting at ₹1,500</div>
+                    <div class="service-hover">
+                        <span>Click to learn more</span>
+                    </div>
+                </div>
+                <div class="service-item clickable" onclick="window.location.href='services.html#graphic-design'">
+                    <div class="service-image">
+                        <img src="https://plus.unsplash.com/premium_photo-1661284886711-4eaee4fa7771?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Graphic Design">
+                    </div>
+                    <i class="fas fa-paint-brush icon-large"></i>
+                    <h3>Graphic Design</h3>
+                    <p>Creating stunning visuals that capture attention and communicate your brand message.</p>
+                    <div class="service-price">Starting at ₹1,200</div>
+                    <div class="service-hover">
+                        <span>Click to learn more</span>
+                    </div>
+                </div>
+                <div class="service-item clickable" onclick="window.location.href='services.html#content-creation'">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1000&q=80" alt="Content Creation">
+                    </div>
+                    <i class="fas fa-pencil-alt icon-large"></i>
+                    <h3>Content Creation</h3>
+                    <p>Engaging and SEO-friendly content that tells your story and attracts your audience.</p>
+                    <div class="service-price">Starting at ₹1,000</div>
+                    <div class="service-hover">
+                        <span>Click to learn more</span>
+                    </div>
+                </div>
+                <div class="service-item clickable" onclick="window.location.href='services.html#seo-services'">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80" alt="SEO Services">
+                    </div>
+                    <i class="fas fa-search icon-large"></i>
+                    <h3>SEO Services</h3>
+                    <p>Improve your online visibility and drive organic traffic to your website.</p>
+                    <div class="service-price">Starting at ₹1,300</div>
+                    <div class="service-hover">
+                        <span>Click to learn more</span>
+                    </div>
+                </div>
+                <div class="service-item clickable" onclick="window.location.href='services.html#mobile-app-development'">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1000&q=80" alt="Mobile App Development">
+                    </div>
+                    <i class="fas fa-mobile-alt icon-large"></i>
+                    <h3>Mobile App Development</h3>
+                    <p>Native and cross-platform mobile applications for iOS and Android.</p>
+                    <div class="service-price">Starting at ₹1,800</div>
+                    <div class="service-hover">
+                        <span>Click to learn more</span>
+                    </div>
+                </div>
+                <div class="service-item clickable" onclick="window.location.href='resume-templates.html'">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=1000&q=80" alt="Resume Builder">
+                    </div>
+                    <i class="fas fa-file-alt icon-large"></i>
+                    <h3>Resume Builder</h3>
+                    <p>Professional resume creation and optimization to help you stand out in the job market.</p>
+                    <div class="service-price">Starting at ₹800</div>
+                    <div class="service-hover">
+                        <span>Click to get started</span>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="services.html" class="btn btn-outline"><span>View All Services</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose-us section-padding bg-light">
+        <div class="container">
+            <h2>Why Partner With Us?</h2>
+            <p class="section-description">Experience the difference of a dedicated team committed to your success.</p>
+            <div class="feature-grid">
+                <div class="feature-card clickable" onclick="window.location.href='about.html'">
+                    <div class="feature-icon">
+                        <i class="fas fa-users-gear"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Experienced Professionals</h3>
+                        <p>Our founder brings seasoned expertise in full-stack development, ensuring high-quality results and innovative solutions.</p>
+                        <div class="feature-stats">
+                            <span class="stat">8+ Years Experience</span>
+                            <span class="stat">500+ Projects</span>
+                        </div>
+                    </div>
+                    <div class="feature-hover">
+                        <span>Learn about our founder</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card clickable" onclick="window.location.href='how-it-works.html'">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Transparent Process</h3>
+                        <p>We keep you informed at every stage, providing clarity and peace of mind throughout the project.</p>
+                        <div class="feature-stats">
+                            <span class="stat">100% Transparency</span>
+                            <span class="stat">Regular Updates</span>
+                        </div>
+                    </div>
+                    <div class="feature-hover">
+                        <span>See our process</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card clickable" onclick="window.location.href='contact.html'">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>On-Time Delivery</h3>
+                        <p>We respect deadlines and strive to deliver projects punctually without compromising quality standards.</p>
+                        <div class="feature-stats">
+                            <span class="stat">95% On-Time</span>
+                            <span class="stat">Quality Assured</span>
+                        </div>
+                    </div>
+                    <div class="feature-hover">
+                        <span>Get started today</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card clickable" onclick="window.location.href='portfolio.html'">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Client-Centric Approach</h3>
+                        <p>Your vision is our priority. We tailor solutions to meet your unique requirements and exceed expectations.</p>
+                        <div class="feature-stats">
+                            <span class="stat">98% Satisfaction</span>
+                            <span class="stat">24/7 Support</span>
+                        </div>
+                    </div>
+                    <div class="feature-hover">
+                        <span>View our work</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works section-padding">
+        <div class="container">
+            <h2>Our Simple Project Process</h2>
+            <p class="section-description">From initial idea to final delivery, we make project completion seamless.</p>
+            <div class="process-steps">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <h3>Consultation</h3>
+                    <p>Share your project details and requirements with our team.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <h3>Strategy & Execution</h3>
+                    <p>We develop a tailored plan and begin expert execution.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <h3>Review & Delivery</h3>
+                    <p>Approve the final product, and we deliver it flawlessly.</p>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="how-it-works.html" class="btn btn-primary"><span>Learn More About Our Process</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-projects section-padding bg-light">
+        <div class="container">
+            <h2>Our Recent Success Stories</h2>
+            <p class="section-description">See how we've helped businesses like yours achieve their goals.</p>
+            <div class="project-grid">
+                <div class="project-item clickable" onclick="window.location.href='portfolio.html#project1'">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=80" alt="E-commerce Store Development">
+                    </div>
+                    <div class="project-content">
+                        <h3>E-commerce Store Development</h3>
+                        <p>Built a custom, high-converting online store for a retail brand with 40% increase in sales.</p>
+                        <div class="project-stats">
+                            <span class="stat">40% Sales Increase</span>
+                            <span class="stat">3 Months</span>
+                        </div>
+                    </div>
+                    <div class="project-hover">
+                        <span>View Project Details</span>
+                    </div>
+                </div>
+                <div class="project-item clickable" onclick="window.location.href='portfolio.html#project2'">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=800&q=80" alt="Brand Identity Redesign">
+                    </div>
+                    <div class="project-content">
+                        <h3>Brand Identity Redesign</h3>
+                        <p>Developed a fresh, modern brand identity and guidelines for a tech startup.</p>
+                        <div class="project-stats">
+                            <span class="stat">Complete Rebrand</span>
+                            <span class="stat">2 Weeks</span>
+                        </div>
+                    </div>
+                    <div class="project-hover">
+                        <span>View Project Details</span>
+                    </div>
+                </div>
+                <div class="project-item clickable" onclick="window.location.href='portfolio.html#project3'">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="SEO Content Strategy">
+                    </div>
+                    <div class="project-content">
+                        <h3>SEO Content Strategy</h3>
+                        <p>Implemented a content strategy that boosted organic traffic by 60% in 3 months.</p>
+                        <div class="project-stats">
+                            <span class="stat">60% Traffic Boost</span>
+                            <span class="stat">3 Months</span>
+                        </div>
+                    </div>
+                    <div class="project-hover">
+                        <span>View Project Details</span>
+                    </div>
+                </div>
+                <div class="project-item clickable" onclick="window.location.href='portfolio.html#project4'">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&q=80" alt="Mobile App Development">
+                    </div>
+                    <div class="project-content">
+                        <h3>Mobile App Development</h3>
+                        <p>Cross-platform mobile application with advanced features and seamless user experience.</p>
+                        <div class="project-stats">
+                            <span class="stat">iOS & Android</span>
+                            <span class="stat">4.8★ Rating</span>
+                        </div>
+                    </div>
+                    <div class="project-hover">
+                        <span>View Project Details</span>
+                    </div>
+                </div>
+                <div class="project-item clickable" onclick="window.location.href='portfolio.html#project5'">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Digital Marketing Campaign">
+                    </div>
+                    <div class="project-content">
+                        <h3>Digital Marketing Campaign</h3>
+                        <p>Comprehensive digital marketing strategy that increased brand awareness by 200%.</p>
+                        <div class="project-stats">
+                            <span class="stat">200% Awareness</span>
+                            <span class="stat">6 Months</span>
+                        </div>
+                    </div>
+                    <div class="project-hover">
+                        <span>View Project Details</span>
+                    </div>
+                </div>
+                <div class="project-item clickable" onclick="window.location.href='portfolio.html#project6'">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=800&q=80" alt="Resume Builder Platform">
+                    </div>
+                    <div class="project-content">
+                        <h3>Resume Builder Platform</h3>
+                        <p>Professional resume creation platform helping thousands land their dream jobs.</p>
+                        <div class="project-stats">
+                            <span class="stat">10K+ Users</span>
+                            <span class="stat">95% Success Rate</span>
+                        </div>
+                    </div>
+                    <div class="project-hover">
+                        <span>View Project Details</span>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="portfolio.html" class="btn btn-outline"><span>View Full Portfolio</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="team-section section-padding bg-light">
+        <div class="container">
+            <h2>Meet Our Founder</h2>
+            <p class="section-description">Leading DigitalCraft Studio with expertise in full-stack development and a passion for creating exceptional digital solutions.</p>
+            <div class="team-grid single-member">
+                <div class="team-member founder-profile">
+                    <div class="member-image">
+                        <img src="images/ayush-singh-founder.jpg" alt="Ayush Singh - Founder & Full Stack Web Developer">
+                    </div>
+                    <h3>Ayush Singh</h3>
+                    <p class="member-role">Founder & Full Stack Web Developer</p>
+                    <p class="member-description">Passionate full-stack developer and entrepreneur with expertise in modern web technologies. Founded DigitalCraft Studio to help businesses transform their digital presence with innovative solutions and exceptional user experiences.</p>
+                    <div class="member-skills">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">UI/UX Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials section-padding bg-light">
+        <div class="container">
+            <h2>What Our Clients Say</h2>
+            <p class="section-description">Real feedback from satisfied clients who have experienced our professional services.</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="testimonial-quote">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"DigitalCraft Studio exceeded our expectations. Their professionalism and dedication were outstanding, delivering our project ahead of schedule and within budget. Our sales increased by 40% within the first month!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?auto=format&fit=crop&w=100&q=80" alt="Priya Sharma">
+                        </div>
+                        <div class="author-info">
+                            <h4>Priya Sharma</h4>
+                            <p class="author-role">CEO, DigitalTech</p>
+                            <p class="author-project">E-commerce Website Development</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="testimonial-quote">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"Working with them was a breeze! They understood our vision perfectly and brought it to life with incredible skill and creativity. The brand redesign project was a huge success and received great feedback from our customers."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=100&q=80" alt="Rajesh Kumar">
+                        </div>
+                        <div class="author-info">
+                            <h4>Rajesh Kumar</h4>
+                            <p class="author-role">Founder, CreativeBiz</p>
+                            <p class="author-project">Brand Identity Redesign</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="testimonial-quote">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"The resume builder service helped me land my dream job. Professional, ATS-optimized, and perfectly tailored to my industry. The templates are modern and the service is incredibly user-friendly!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=80" alt="Anjali Patel">
+                        </div>
+                        <div class="author-info">
+                            <h4>Anjali Patel</h4>
+                            <p class="author-role">Marketing Manager</p>
+                            <p class="author-project">Resume Builder Service</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="testimonial-quote">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"The content strategy implementation resulted in a 60% increase in organic traffic. The team's expertise in SEO and content creation is outstanding. They delivered measurable results that exceeded our goals."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Vikram Singh">
+                        </div>
+                        <div class="author-info">
+                            <h4>Vikram Singh</h4>
+                            <p class="author-role">CTO, TechCorp</p>
+                            <p class="author-project">SEO Content Strategy</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="testimonial-quote">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"The mobile app development exceeded our expectations. The app is user-friendly, fast, and has received excellent reviews. The team's technical expertise and attention to detail are remarkable."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=100&q=80" alt="Meera Kapoor">
+                        </div>
+                        <div class="author-info">
+                            <h4>Meera Kapoor</h4>
+                            <p class="author-role">Product Manager, MobileTech</p>
+                            <p class="author-project">Mobile App Development</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="testimonial-quote">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"Working with DigitalCraft Studio was a game-changer for our business. Their digital marketing campaign increased our brand awareness by 200% and generated quality leads consistently."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt="Arjun Mehta">
+                        </div>
+                        <div class="author-info">
+                            <h4>Arjun Mehta</h4>
+                            <p class="author-role">Director, GrowthCorp</p>
+                            <p class="author-project">Digital Marketing Campaign</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 50px;">
+                <a href="portfolio.html" class="btn btn-outline"><span>View All Testimonials</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section bg-dark text-white section-padding">
+        <div class="container text-center">
+            <h2>Ready to Start Your Next Project?</h2>
+            <p>Let's collaborate and bring your vision to life. Get in touch for a free consultation.</p>
+            <a href="contact.html" class="btn btn-primary btn-large"><span>Get a Free Consultation</span></a>
+        </div>
+    </section>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-toggle" id="chatbotToggle">
+            <i class="fas fa-comments"></i>
+            <span>Need Help?</span>
+        </div>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <h3><i class="fas fa-robot"></i> DigitalCraft Assistant</h3>
+                <button class="chatbot-close" id="chatbotClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot-message">
+                    <p>Hello! I'm your DigitalCraft assistant. How can I help you today?</p>
+                    <div class="quick-options">
+                        <button class="quick-option" data-option="services">Our Services</button>
+                        <button class="quick-option" data-option="pricing">Pricing</button>
+                        <button class="quick-option" data-option="contact">Contact Us</button>
+                        <button class="quick-option" data-option="resume">Resume Builder</button>
+                    </div>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatbotInput" placeholder="Type your message...">
+                <button id="chatbotSend">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col about-col">
+                    <h3>DigitalCraft Studio</h3>
+                    <p>Professional project completion services tailored to your unique business needs. We turn ideas into reality.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 1621-A Near Old Bus Stand, Mathura, UP, INDIA</p>
+                    <p><i class="fas fa-phone"></i> +91 9897600313</p>
+                    <p><i class="fas fa-envelope"></i> ayushsingh.official.1310@gmail.com</p>
+                </div>
+                <div class="footer-col social-col">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DigitalCraft Studio. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-of-service.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const navToggle = document.querySelector('.nav-toggle');
+            const mainNav = document.querySelector('.main-nav');
+
+            if (navToggle && mainNav) {
+                navToggle.addEventListener('click', function() {
+                    mainNav.classList.toggle('active');
+                });
+            }
+
+            // Enhanced Chatbot functionality
+            const chatbotToggle = document.getElementById('chatbotToggle');
+            const chatbotWindow = document.getElementById('chatbotWindow');
+            const chatbotClose = document.getElementById('chatbotClose');
+            const chatbotMessages = document.getElementById('chatbotMessages');
+            const chatbotInput = document.getElementById('chatbotInput');
+            const chatbotSend = document.getElementById('chatbotSend');
+
+            // AI-like keyword detection and responses
+            const chatbotAI = {
+                keywords: {
+                    'web development': {
+                        message: "🚀 **Web Development Services:**\n\n• Custom Website Development\n• E-commerce Solutions\n• WordPress Development\n• React/Node.js Applications\n• Responsive Design\n\n💰 **Pricing:** ₹1,500 - ₹2,500\n⏱️ **Timeline:** 2-4 weeks\n\nWould you like a free consultation?",
+                        options: ["Get Quote", "View Portfolio", "Contact Developer"]
+                    },
+                    'graphic design': {
+                        message: "🎨 **Graphic Design Services:**\n\n• Logo Design & Branding\n• Social Media Graphics\n• Marketing Materials\n• UI/UX Design\n• Print Design\n\n💰 **Pricing:** ₹1,200 - ₹1,800\n⏱️ **Timeline:** 1-2 weeks\n\nReady to create your brand identity?",
+                        options: ["Start Design", "View Samples", "Get Quote"]
+                    },
+                    'resume': {
+                        message: "📄 **Resume Builder Service:**\n\n✅ Professional ATS-optimized templates\n✅ Cover letter writing\n✅ LinkedIn profile optimization\n✅ Career consultation\n✅ Unlimited revisions\n\n💰 **Starting at:** ₹800\n⏱️ **Delivery:** 24-48 hours\n\nLet's build your winning resume!",
+                        options: ["Choose Template", "Get Professional Help", "View Samples"]
+                    },
+                    'seo': {
+                        message: "🔍 **SEO Services:**\n\n• Technical SEO Optimization\n• Content Strategy\n• Keyword Research\n• Local SEO\n• Analytics & Reporting\n\n💰 **Pricing:** ₹1,300 - ₹1,700\n📈 **Results:** 3-6 months\n\nReady to boost your rankings?",
+                        options: ["SEO Audit", "Get Quote", "View Case Studies"]
+                    },
+                    'mobile app': {
+                        message: "📱 **Mobile App Development:**\n\n• iOS & Android Apps\n• Cross-platform Development\n• App Store Optimization\n• Maintenance & Updates\n• UI/UX Design\n\n💰 **Pricing:** ₹1,800 - ₹2,500\n⏱️ **Timeline:** 6-12 weeks\n\nLet's build your app!",
+                        options: ["App Consultation", "Get Quote", "View Apps"]
+                    },
+                    'price': {
+                        message: "💰 **Transparent Pricing:**\n\n• **Basic Projects:** ₹1,000 - ₹1,500\n• **Standard Projects:** ₹1,500 - ₹2,000\n• **Complex Projects:** ₹2,000 - ₹2,500\n• **Resume Services:** ₹800 - ₹1,200\n\n✅ All prices include:\n• Unlimited revisions\n• 30-day support\n• Source code/files\n• Documentation\n\nNeed a custom quote?",
+                        options: ["Get Custom Quote", "View Services", "Contact Sales"]
+                    },
+                                         'contact': {
+                         message: "📞 **Contact Information:**\n\n📧 **Email:** ayushsingh.official.1310@gmail.com\n📱 **Phone:** +91 9897600313\n📍 **Address:** 1621-A Near Old Bus Stand, Mathura, UP, INDIA\n⏰ **Hours:** 24/7 Support\n\n💬 **Quick Contact Options:**\n• Free consultation call\n• WhatsApp support\n• Email support\n• Live chat\n\nHow would you like to reach us?",
+                         options: ["Schedule Call", "WhatsApp", "Email Us"]
+                     },
+                    'portfolio': {
+                        message: "🎯 **Our Portfolio Highlights:**\n\n• E-commerce Store (40% sales increase)\n• Brand Identity Redesign\n• SEO Content Strategy (60% traffic boost)\n• Mobile App Development\n• Resume Builder Platform\n• Digital Marketing Campaigns\n\n📊 **Success Metrics:**\n• 500+ projects completed\n• 98% client satisfaction\n• 95% on-time delivery\n\nWant to see more?",
+                        options: ["View Portfolio", "Case Studies", "Client Testimonials"]
+                    },
+                    'timeline': {
+                        message: "⏱️ **Project Timelines:**\n\n• **Simple Websites:** 1-2 weeks\n• **Complex Websites:** 3-4 weeks\n• **E-commerce:** 4-6 weeks\n• **Mobile Apps:** 6-12 weeks\n• **Graphic Design:** 1-2 weeks\n• **SEO Projects:** 3-6 months\n• **Resume Services:** 24-48 hours\n\nWe always deliver on time!",
+                        options: ["Start Project", "Get Timeline", "Contact Us"]
+                    }
+                },
+
+                // AI-like response generation
+                generateResponse: function(userMessage) {
+                    const message = userMessage.toLowerCase();
+                    let bestMatch = null;
+                    let highestScore = 0;
+
+                    // Check for exact keyword matches
+                    for (const [keyword, response] of Object.entries(this.keywords)) {
+                        if (message.includes(keyword)) {
+                            return response;
+                        }
+                    }
+
+                    // Check for partial matches and synonyms
+                    const synonyms = {
+                        'website': 'web development',
+                        'site': 'web development',
+                        'logo': 'graphic design',
+                        'design': 'graphic design',
+                        'cv': 'resume',
+                        'resume': 'resume',
+                        'cost': 'price',
+                        'money': 'price',
+                        'payment': 'price',
+                        'call': 'contact',
+                        'phone': 'contact',
+                        'email': 'contact',
+                        'work': 'portfolio',
+                        'projects': 'portfolio',
+                        'examples': 'portfolio',
+                        'time': 'timeline',
+                        'duration': 'timeline',
+                        'how long': 'timeline'
+                    };
+
+                    for (const [synonym, keyword] of Object.entries(synonyms)) {
+                        if (message.includes(synonym)) {
+                            return this.keywords[keyword];
+                        }
+                    }
+
+                    // Default response with helpful suggestions
+                    return {
+                        message: "I understand you're interested in our services! Here are some popular topics:\n\n🔍 **What would you like to know about?**\n• Web Development & Websites\n• Graphic Design & Branding\n• Resume Builder Services\n• SEO & Digital Marketing\n• Mobile App Development\n• Pricing & Quotes\n• Portfolio & Work Examples\n• Contact Information\n\nJust type your question or use the quick options below!",
+                        options: ["Web Development", "Graphic Design", "Resume Builder", "Pricing", "Contact Us"]
+                    };
+                }
+            };
+
+            // Toggle chatbot
+            chatbotToggle.addEventListener('click', function() {
+                chatbotWindow.classList.toggle('active');
+                if (chatbotWindow.classList.contains('active')) {
+                    chatbotInput.focus();
+                }
+            });
+
+            chatbotClose.addEventListener('click', function() {
+                chatbotWindow.classList.remove('active');
+            });
+
+            // Enhanced send message function
+            function sendMessage(message, isUser = true, options = null) {
+                const messageDiv = document.createElement('div');
+                messageDiv.className = `message ${isUser ? 'user-message' : 'bot-message'}`;
+                
+                if (isUser) {
+                    messageDiv.innerHTML = `<p>${message}</p>`;
+                } else {
+                    messageDiv.innerHTML = `<p>${message}</p>`;
+                    if (options && options.length > 0) {
+                        const optionsDiv = document.createElement('div');
+                        optionsDiv.className = 'quick-options';
+                        options.forEach(opt => {
+                            const button = document.createElement('button');
+                            button.className = 'quick-option';
+                            button.textContent = opt;
+                            button.dataset.option = opt.toLowerCase().replace(/[^a-z0-9]/g, '');
+                            optionsDiv.appendChild(button);
+                        });
+                        messageDiv.appendChild(optionsDiv);
+                    }
+                }
+                
+                chatbotMessages.appendChild(messageDiv);
+                chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+            }
+
+            // Handle quick options with enhanced responses
+            document.addEventListener('click', function(e) {
+                if (e.target.classList.contains('quick-option')) {
+                    const option = e.target.dataset.option;
+                    const userMessage = e.target.textContent;
+                    
+                    sendMessage(userMessage, true);
+                    
+                    setTimeout(() => {
+                        const response = chatbotAI.generateResponse(userMessage);
+                        sendMessage(response.message, false, response.options);
+                    }, 500);
+                }
+            });
+
+            // Enhanced text input handling
+            function handleUserInput() {
+                const message = chatbotInput.value.trim();
+                if (message) {
+                    sendMessage(message, true);
+                    chatbotInput.value = '';
+                    
+                    // Show typing indicator
+                    const typingDiv = document.createElement('div');
+                    typingDiv.className = 'message bot-message typing';
+                    typingDiv.innerHTML = '<p><i class="fas fa-circle"></i><i class="fas fa-circle"></i><i class="fas fa-circle"></i></p>';
+                    chatbotMessages.appendChild(typingDiv);
+                    chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+                    
+                    setTimeout(() => {
+                        // Remove typing indicator
+                        typingDiv.remove();
+                        
+                        // Generate AI response
+                        const response = chatbotAI.generateResponse(message);
+                        sendMessage(response.message, false, response.options);
+                    }, 1000 + Math.random() * 1000); // Random delay for natural feel
+                }
+            }
+
+            chatbotSend.addEventListener('click', handleUserInput);
+            chatbotInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    handleUserInput();
+                }
+            });
+
+            // Auto-focus input when chatbot opens
+            chatbotToggle.addEventListener('click', function() {
+                setTimeout(() => {
+                    chatbotInput.focus();
+                }, 300);
+            });
+        });
+    </script>
+
+    <script>
+      const darkModeToggle = document.getElementById('darkModeToggle');
+      const darkModeIcon = document.getElementById('darkModeIcon');
+      const body = document.body;
+      // Load preference
+      if (localStorage.getItem('darkTheme') === 'true') {
+        body.classList.add('dark-theme');
+        darkModeIcon.textContent = '☀️';
+      }
+      darkModeToggle.addEventListener('click', function() {
+        body.classList.toggle('dark-theme');
+        const isDark = body.classList.contains('dark-theme');
+        darkModeIcon.textContent = isDark ? '☀️' : '🌙';
+        localStorage.setItem('darkTheme', isDark);
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - DigitalCraft Studio</title>
+    <meta name="description" content="Secure payment gateway for DigitalCraft Studio services. Choose your plan and complete payment to get started.">
+    <link rel="stylesheet" href="css1.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">DigitalCraft Studio</a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero hero-small payment-hero">
+      <button id="darkModeToggle" aria-label="Toggle dark mode" style="position:absolute;top:24px;right:32px;z-index:10;background:rgba(0,0,0,0.08);border:none;border-radius:50%;padding:8px 10px;cursor:pointer;font-size:1.3em;transition:background 0.2s;box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+        <span id="darkModeIcon">🌙</span>
+      </button>
+      <div class="container">
+            <div class="hero-content">
+                <h1>Complete Your Payment</h1>
+                <p>Choose your plan and securely complete your payment to get started</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="payment-section section-padding">
+        <div class="container">
+            <div class="payment-content">
+                <div class="order-summary">
+                    <h2>Order Summary</h2>
+                    <div class="order-details" id="orderDetails">
+                        <!-- Order details will be populated by JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="payment-options">
+                    <h2>Select Payment Method</h2>
+                    <div class="payment-methods">
+                        <div class="payment-method">
+                            <input type="radio" id="razorpay" name="paymentMethod" value="razorpay" checked>
+                            <label for="razorpay">
+                                <i class="fas fa-credit-card"></i>
+                                <span>Credit/Debit Card</span>
+                            </label>
+                        </div>
+                        <div class="payment-method">
+                            <input type="radio" id="upi" name="paymentMethod" value="upi">
+                            <label for="upi">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>UPI Payment</span>
+                            </label>
+                        </div>
+                        <div class="payment-method">
+                            <input type="radio" id="netbanking" name="paymentMethod" value="netbanking">
+                            <label for="netbanking">
+                                <i class="fas fa-university"></i>
+                                <span>Net Banking</span>
+                            </label>
+                        </div>
+                        <div class="payment-method">
+                            <input type="radio" id="wallet" name="paymentMethod" value="wallet">
+                            <label for="wallet">
+                                <i class="fas fa-wallet"></i>
+                                <span>Digital Wallets</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="payment-form">
+                        <div class="form-group">
+                            <label for="cardNumber">Card Number</label>
+                            <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="expiryDate">Expiry Date</label>
+                                <input type="text" id="expiryDate" placeholder="MM/YY" maxlength="5">
+                            </div>
+                            <div class="form-group">
+                                <label for="cvv">CVV</label>
+                                <input type="text" id="cvv" placeholder="123" maxlength="4">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="cardName">Cardholder Name</label>
+                            <input type="text" id="cardName" placeholder="Name on card">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="your@email.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="+91 9897600313">
+                        </div>
+                    </div>
+                    
+                    <div class="payment-security">
+                        <div class="security-badges">
+                            <div class="security-badge">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>SSL Secured</span>
+                            </div>
+                            <div class="security-badge">
+                                <i class="fas fa-lock"></i>
+                                <span>256-bit Encryption</span>
+                            </div>
+                            <div class="security-badge">
+                                <i class="fas fa-check-circle"></i>
+                                <span>PCI Compliant</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button type="button" id="payNowBtn" class="btn btn-primary btn-large">
+                        <i class="fas fa-lock"></i>
+                        Pay Securely Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="payment-info section-padding bg-light">
+        <div class="container">
+            <h2>Why Choose Our Secure Payment?</h2>
+            <div class="payment-features">
+                <div class="payment-feature">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>100% Secure</h3>
+                    <p>All transactions are encrypted with bank-level security protocols</p>
+                </div>
+                <div class="payment-feature">
+                    <i class="fas fa-clock"></i>
+                    <h3>Instant Processing</h3>
+                    <p>Get immediate access to your service after successful payment</p>
+                </div>
+                <div class="payment-feature">
+                    <i class="fas fa-undo"></i>
+                    <h3>Money Back Guarantee</h3>
+                    <p>30-day money-back guarantee if not satisfied with our service</p>
+                </div>
+                <div class="payment-feature">
+                    <i class="fas fa-headset"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock customer support for any payment issues</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col about-col">
+                    <h3>DigitalCraft Studio</h3>
+                    <p>Professional project completion services tailored to your unique business needs. We turn ideas into reality.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 1621-A Near Old Bus Stand, Mathura, UP, INDIA</p>
+                    <p><i class="fas fa-phone"></i> +91 9897600313</p>
+                    <p><i class="fas fa-envelope"></i> ayushsingh.official.1310@gmail.com</p>
+                </div>
+                <div class="footer-col social-col">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DigitalCraft Studio. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-of-service.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const navToggle = document.querySelector('.nav-toggle');
+            const mainNav = document.querySelector('.main-nav');
+
+            if (navToggle && mainNav) {
+                navToggle.addEventListener('click', function() {
+                    mainNav.classList.toggle('active');
+                });
+            }
+
+            // Get order details from URL parameters
+            const urlParams = new URLSearchParams(window.location.search);
+            const service = urlParams.get('service');
+            const plan = urlParams.get('plan');
+            const price = urlParams.get('price');
+
+            // Populate order details
+            const orderDetails = document.getElementById('orderDetails');
+            if (orderDetails) {
+                orderDetails.innerHTML = `
+                    <div class="order-item">
+                        <div class="order-info">
+                            <h3>${service || 'Resume Builder Service'}</h3>
+                            <p>${plan || 'Professional Resume Package'}</p>
+                        </div>
+                        <div class="order-price">
+                            <span class="price">₹${price || '800'}</span>
+                        </div>
+                    </div>
+                    <div class="order-total">
+                        <div class="total-row">
+                            <span>Subtotal:</span>
+                            <span>₹${price || '800'}</span>
+                        </div>
+                        <div class="total-row">
+                            <span>Tax (18% GST):</span>
+                            <span>₹${Math.round((parseInt(price || 800) * 0.18))}</span>
+                        </div>
+                        <div class="total-row total">
+                            <span>Total:</span>
+                            <span>₹${Math.round(parseInt(price || 800) * 1.18)}</span>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Payment method selection
+            const paymentMethods = document.querySelectorAll('input[name="paymentMethod"]');
+            paymentMethods.forEach(method => {
+                method.addEventListener('change', function() {
+                    // Update form based on payment method
+                    const paymentForm = document.querySelector('.payment-form');
+                    if (this.value === 'upi') {
+                        paymentForm.innerHTML = `
+                            <div class="form-group">
+                                <label for="upiId">UPI ID</label>
+                                <input type="text" id="upiId" placeholder="yourname@upi">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="your@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" placeholder="+91 9897600313">
+                            </div>
+                        `;
+                    } else if (this.value === 'netbanking') {
+                        paymentForm.innerHTML = `
+                            <div class="form-group">
+                                <label for="bank">Select Bank</label>
+                                <select id="bank">
+                                    <option value="">Choose your bank</option>
+                                    <option value="sbi">State Bank of India</option>
+                                    <option value="hdfc">HDFC Bank</option>
+                                    <option value="icici">ICICI Bank</option>
+                                    <option value="axis">Axis Bank</option>
+                                    <option value="kotak">Kotak Mahindra Bank</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="your@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" placeholder="+91 9897600313">
+                            </div>
+                        `;
+                    } else {
+                        paymentForm.innerHTML = `
+                            <div class="form-group">
+                                <label for="cardNumber">Card Number</label>
+                                <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="expiryDate">Expiry Date</label>
+                                    <input type="text" id="expiryDate" placeholder="MM/YY" maxlength="5">
+                                </div>
+                                <div class="form-group">
+                                    <label for="cvv">CVV</label>
+                                    <input type="text" id="cvv" placeholder="123" maxlength="4">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="cardName">Cardholder Name</label>
+                                <input type="text" id="cardName" placeholder="Name on card">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="your@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" placeholder="+91 9897600313">
+                            </div>
+                        `;
+                    }
+                });
+            });
+
+            // Pay Now button
+            const payNowBtn = document.getElementById('payNowBtn');
+            if (payNowBtn) {
+                payNowBtn.addEventListener('click', function() {
+                    // Show loading state
+                    this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+                    this.disabled = true;
+
+                    // Simulate payment processing
+                    setTimeout(() => {
+                        // Redirect to success page or resume builder based on service
+                        if (service === 'resume-builder') {
+                            window.location.href = 'resume-builder.html?access=granted';
+                        } else {
+                            window.location.href = 'payment-success.html';
+                        }
+                    }, 3000);
+                });
+            }
+
+            // Card number formatting (with event delegation)
+            document.addEventListener('input', function(e) {
+                if (e.target.id === 'cardNumber') {
+                    let value = e.target.value.replace(/\s+/g, '').replace(/[^0-9]/gi, '');
+                    let formattedValue = value.match(/.{1,4}/g)?.join(' ') || value;
+                    e.target.value = formattedValue;
+                }
+                
+                if (e.target.id === 'expiryDate') {
+                    let value = e.target.value.replace(/\D/g, '');
+                    if (value.length >= 2) {
+                        value = value.slice(0, 2) + '/' + value.slice(2, 4);
+                    }
+                    e.target.value = value;
+                }
+            });
+        });
+    </script>
+
+    <script>
+      const darkModeToggle = document.getElementById('darkModeToggle');
+      const darkModeIcon = document.getElementById('darkModeIcon');
+      const body = document.body;
+      // Load preference
+      if (localStorage.getItem('darkTheme') === 'true') {
+        body.classList.add('dark-theme');
+        darkModeIcon.textContent = '☀️';
+      }
+      darkModeToggle.addEventListener('click', function() {
+        body.classList.toggle('dark-theme');
+        const isDark = body.classList.contains('dark-theme');
+        darkModeIcon.textContent = isDark ? '☀️' : '🌙';
+        localStorage.setItem('darkTheme', isDark);
+      });
+    </script>
+  </body>
+</html> 

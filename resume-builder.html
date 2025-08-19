@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Resume Builder - DigitalCraft Studio</title>
+    <meta name="description" content="Create professional resumes with our easy-to-use resume builder. ATS-optimized templates for better job applications.">
+    <link rel="stylesheet" href="css1.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">DigitalCraft Studio</a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero hero-small resume-hero">
+      <button id="darkModeToggle" aria-label="Toggle dark mode" style="position:absolute;top:24px;right:32px;z-index:10;background:rgba(0,0,0,0.08);border:none;border-radius:50%;padding:8px 10px;cursor:pointer;font-size:1.3em;transition:background 0.2s;box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+        <span id="darkModeIcon">🌙</span>
+      </button>
+      <div class="container">
+            <div class="hero-content">
+                <h1>Professional Resume Builder</h1>
+                <p>Create ATS-optimized resumes that help you stand out in the job market</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="resume-builder section-padding">
+        <div class="container">
+            <div id="paymentRequired" class="payment-required" style="display: none;">
+                <div class="payment-required-content">
+                    <i class="fas fa-lock"></i>
+                    <h2>Payment Required</h2>
+                    <p>To access our professional resume builder, please complete your payment first.</p>
+                    <div class="payment-options">
+                        <a href="resume-templates.html" class="btn btn-primary">Choose Template & Pay</a>
+                        <a href="contact.html" class="btn btn-outline">Contact Support</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="resumeBuilderContent" class="resume-builder-content" style="display: none;">
+                <div class="resume-form-section">
+                    <h2>Build Your Professional Resume</h2>
+                    <p class="section-description">Fill in your details below to create a professional, ATS-optimized resume.</p>
+                    
+                    <form id="resumeForm" class="resume-form">
+                        <div class="form-section">
+                            <h3><i class="fas fa-user"></i> Personal Information</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone *</label>
+                                    <input type="tel" id="phone" name="phone" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="address">Address</label>
+                                <textarea id="address" name="address" rows="2"></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="linkedin">LinkedIn Profile</label>
+                                <input type="url" id="linkedin" name="linkedin">
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3><i class="fas fa-briefcase"></i> Professional Summary</h3>
+                            <div class="form-group">
+                                <label for="summary">Professional Summary *</label>
+                                <textarea id="summary" name="summary" rows="4" placeholder="Write a compelling professional summary that highlights your key strengths and career objectives..." required></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                            <div id="educationContainer">
+                                <div class="education-item">
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="degree1">Degree/Certification *</label>
+                                            <input type="text" id="degree1" name="degree[]" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="institution1">Institution *</label>
+                                            <input type="text" id="institution1" name="institution[]" required>
+                                        </div>
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="graduationYear1">Graduation Year *</label>
+                                            <input type="number" id="graduationYear1" name="graduationYear[]" min="1950" max="2030" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="gpa1">GPA (Optional)</label>
+                                            <input type="text" id="gpa1" name="gpa[]" placeholder="3.8/4.0">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button type="button" id="addEducation" class="btn btn-outline">+ Add More Education</button>
+                        </div>
+
+                        <div class="form-section">
+                            <h3><i class="fas fa-briefcase"></i> Work Experience</h3>
+                            <div id="experienceContainer">
+                                <div class="experience-item">
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="jobTitle1">Job Title *</label>
+                                            <input type="text" id="jobTitle1" name="jobTitle[]" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="company1">Company *</label>
+                                            <input type="text" id="company1" name="company[]" required>
+                                        </div>
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="startDate1">Start Date *</label>
+                                            <input type="month" id="startDate1" name="startDate[]" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="endDate1">End Date</label>
+                                            <input type="month" id="endDate1" name="endDate[]">
+                                            <div class="checkbox-group">
+                                                <input type="checkbox" id="currentJob1" name="currentJob[]">
+                                                <label for="currentJob1">Current Position</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="jobDescription1">Job Description *</label>
+                                        <textarea id="jobDescription1" name="jobDescription[]" rows="4" placeholder="Describe your responsibilities and achievements..." required></textarea>
+                                    </div>
+                                </div>
+                            </div>
+                            <button type="button" id="addExperience" class="btn btn-outline">+ Add More Experience</button>
+                        </div>
+
+                        <div class="form-section">
+                            <h3><i class="fas fa-tools"></i> Skills</h3>
+                            <div class="form-group">
+                                <label for="skills">Skills (comma-separated) *</label>
+                                <textarea id="skills" name="skills" rows="3" placeholder="e.g., JavaScript, React, Project Management, Leadership..." required></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3><i class="fas fa-certificate"></i> Certifications (Optional)</h3>
+                            <div id="certificationContainer">
+                                <div class="certification-item">
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="certName1">Certification Name</label>
+                                            <input type="text" id="certName1" name="certName[]">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="certIssuer1">Issuing Organization</label>
+                                            <input type="text" id="certIssuer1" name="certIssuer[]">
+                                        </div>
+                                    </div>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="certDate1">Date Obtained</label>
+                                            <input type="month" id="certDate1" name="certDate[]">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="certExpiry1">Expiry Date (if applicable)</label>
+                                            <input type="month" id="certExpiry1" name="certExpiry[]">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button type="button" id="addCertification" class="btn btn-outline">+ Add More Certifications</button>
+                        </div>
+
+                        <div class="form-section">
+                            <h3><i class="fas fa-trophy"></i> Achievements (Optional)</h3>
+                            <div class="form-group">
+                                <label for="achievements">Key Achievements</label>
+                                <textarea id="achievements" name="achievements" rows="3" placeholder="List your key achievements, awards, or recognitions..."></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-large">Generate Resume</button>
+                            <button type="button" id="previewBtn" class="btn btn-secondary">Preview</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="resume-preview-section">
+                    <h3>Resume Preview</h3>
+                    <div id="resumePreview" class="resume-preview">
+                        <div class="preview-placeholder">
+                            <i class="fas fa-file-alt"></i>
+                            <p>Your resume preview will appear here</p>
+                        </div>
+                    </div>
+                    <div class="preview-actions">
+                        <button id="downloadBtn" class="btn btn-primary" disabled>Download PDF</button>
+                        <button id="printBtn" class="btn btn-outline" disabled>Print Resume</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="resume-features section-padding bg-light">
+        <div class="container">
+            <h2>Why Choose Our Resume Builder?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-search"></i>
+                    <h3>ATS Optimized</h3>
+                    <p>Our templates are designed to pass Applicant Tracking Systems and increase your interview chances.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-palette"></i>
+                    <h3>Professional Templates</h3>
+                    <p>Choose from multiple professional templates that suit your industry and experience level.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-download"></i>
+                    <h3>Multiple Formats</h3>
+                    <p>Download your resume in PDF, Word, or plain text formats for different application requirements.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-edit"></i>
+                    <h3>Easy Customization</h3>
+                    <p>Simple form-based interface that makes it easy to create and update your resume anytime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section bg-dark text-white section-padding">
+        <div class="container text-center">
+            <h2>Need Professional Resume Writing Services?</h2>
+            <p>Our expert writers can help you create a compelling resume that stands out from the competition.</p>
+            <a href="contact.html" class="btn btn-primary btn-large">Get Professional Help</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col about-col">
+                    <h3>DigitalCraft Studio</h3>
+                    <p>Professional project completion services tailored to your unique business needs. We turn ideas into reality.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 1621-A Near Old Bus Stand, Mathura, UP, INDIA</p>
+                    <p><i class="fas fa-phone"></i> +91 9897600313</p>
+                    <p><i class="fas fa-envelope"></i> ayushsingh.official.1310@gmail.com</p>
+                </div>
+                <div class="footer-col social-col">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DigitalCraft Studio. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-of-service.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check for payment access
+            const urlParams = new URLSearchParams(window.location.search);
+            const access = urlParams.get('access');
+            
+            const paymentRequired = document.getElementById('paymentRequired');
+            const resumeBuilderContent = document.getElementById('resumeBuilderContent');
+            
+            if (access === 'granted') {
+                paymentRequired.style.display = 'none';
+                resumeBuilderContent.style.display = 'grid';
+            } else {
+                paymentRequired.style.display = 'block';
+                resumeBuilderContent.style.display = 'none';
+            }
+
+            // Navigation toggle
+            const navToggle = document.querySelector('.nav-toggle');
+            const mainNav = document.querySelector('.main-nav');
+
+            if (navToggle && mainNav) {
+                navToggle.addEventListener('click', function() {
+                    mainNav.classList.toggle('active');
+                });
+            }
+
+            // Dark mode toggle
+            const darkModeToggle = document.getElementById('darkModeToggle');
+            const darkModeIcon = document.getElementById('darkModeIcon');
+            const body = document.body;
+
+            function toggleDarkMode() {
+                body.classList.toggle('dark-mode');
+                if (body.classList.contains('dark-mode')) {
+                    darkModeIcon.textContent = '☀️'; // Sun icon
+                    localStorage.setItem('darkMode', 'true');
+                } else {
+                    darkModeIcon.textContent = '🌙'; // Moon icon
+                    localStorage.setItem('darkMode', 'false');
+                }
+            }
+
+            if (darkModeToggle) {
+                darkModeToggle.addEventListener('click', toggleDarkMode);
+            }
+
+            // Check for saved dark mode preference on page load
+            const savedDarkMode = localStorage.getItem('darkMode');
+            if (savedDarkMode === 'true') {
+                body.classList.add('dark-mode');
+                darkModeIcon.textContent = '☀️';
+            } else {
+                body.classList.remove('dark-mode');
+                darkModeIcon.textContent = '🌙';
+            }
+
+            // Resume builder functionality
+            let educationCount = 1;
+            let experienceCount = 1;
+            let certificationCount = 1;
+
+            // Add education
+            document.getElementById('addEducation').addEventListener('click', function() {
+                educationCount++;
+                const container = document.getElementById('educationContainer');
+                const newEducation = document.createElement('div');
+                newEducation.className = 'education-item';
+                newEducation.innerHTML = `
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="degree${educationCount}">Degree/Certification</label>
+                            <input type="text" id="degree${educationCount}" name="degree[]">
+                        </div>
+                        <div class="form-group">
+                            <label for="institution${educationCount}">Institution</label>
+                            <input type="text" id="institution${educationCount}" name="institution[]">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="graduationYear${educationCount}">Graduation Year</label>
+                            <input type="number" id="graduationYear${educationCount}" name="graduationYear[]" min="1950" max="2030">
+                        </div>
+                        <div class="form-group">
+                            <label for="gpa${educationCount}">GPA (Optional)</label>
+                            <input type="text" id="gpa${educationCount}" name="gpa[]" placeholder="3.8/4.0">
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-outline btn-small remove-item">Remove</button>
+                `;
+                container.appendChild(newEducation);
+            });
+
+            // Add experience
+            document.getElementById('addExperience').addEventListener('click', function() {
+                experienceCount++;
+                const container = document.getElementById('experienceContainer');
+                const newExperience = document.createElement('div');
+                newExperience.className = 'experience-item';
+                newExperience.innerHTML = `
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="jobTitle${experienceCount}">Job Title</label>
+                            <input type="text" id="jobTitle${experienceCount}" name="jobTitle[]">
+                        </div>
+                        <div class="form-group">
+                            <label for="company${experienceCount}">Company</label>
+                            <input type="text" id="company${experienceCount}" name="company[]">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="startDate${experienceCount}">Start Date</label>
+                            <input type="month" id="startDate${experienceCount}" name="startDate[]">
+                        </div>
+                        <div class="form-group">
+                            <label for="endDate${experienceCount}">End Date</label>
+                            <input type="month" id="endDate${experienceCount}" name="endDate[]">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="currentJob${experienceCount}" name="currentJob[]">
+                                <label for="currentJob${experienceCount}">Current Position</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="jobDescription${experienceCount}">Job Description</label>
+                        <textarea id="jobDescription${experienceCount}" name="jobDescription[]" rows="4" placeholder="Describe your responsibilities and achievements..."></textarea>
+                    </div>
+                    <button type="button" class="btn btn-outline btn-small remove-item">Remove</button>
+                `;
+                container.appendChild(newExperience);
+            });
+
+            // Add certification
+            document.getElementById('addCertification').addEventListener('click', function() {
+                certificationCount++;
+                const container = document.getElementById('certificationContainer');
+                const newCertification = document.createElement('div');
+                newCertification.className = 'certification-item';
+                newCertification.innerHTML = `
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="certName${certificationCount}">Certification Name</label>
+                            <input type="text" id="certName${certificationCount}" name="certName[]">
+                        </div>
+                        <div class="form-group">
+                            <label for="certIssuer${certificationCount}">Issuing Organization</label>
+                            <input type="text" id="certIssuer${certificationCount}" name="certIssuer[]">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="certDate${certificationCount}">Date Obtained</label>
+                            <input type="month" id="certDate${certificationCount}" name="certDate[]">
+                        </div>
+                        <div class="form-group">
+                            <label for="certExpiry${certificationCount}">Expiry Date (if applicable)</label>
+                            <input type="month" id="certExpiry${certificationCount}" name="certExpiry[]">
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-outline btn-small remove-item">Remove</button>
+                `;
+                container.appendChild(newCertification);
+            });
+
+            // Remove items
+            document.addEventListener('click', function(e) {
+                if (e.target.classList.contains('remove-item')) {
+                    e.target.parentElement.remove();
+                }
+            });
+
+            // Form submission
+            document.getElementById('resumeForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                generateResume();
+            });
+
+            // Preview button
+            document.getElementById('previewBtn').addEventListener('click', function() {
+                generateResume();
+            });
+
+            function generateResume() {
+                const formData = new FormData(document.getElementById('resumeForm'));
+                const data = Object.fromEntries(formData);
+                
+                // Generate resume preview
+                const preview = document.getElementById('resumePreview');
+                preview.innerHTML = `
+                    <div class="resume-template">
+                        <div class="resume-header">
+                            <h1>${data.firstName || 'Your'} ${data.lastName || 'Name'}</h1>
+                            <p class="contact-info">
+                                ${data.email ? data.email + ' | ' : ''}
+                                ${data.phone ? data.phone + ' | ' : ''}
+                                ${data.linkedin ? 'LinkedIn: ' + data.linkedin : ''}
+                            </p>
+                        </div>
+                        <div class="resume-section">
+                            <h2>Professional Summary</h2>
+                            <p>${data.summary || 'Professional summary will appear here...'}</p>
+                        </div>
+                        <div class="resume-section">
+                            <h2>Skills</h2>
+                            <p>${data.skills || 'Skills will appear here...'}</p>
+                        </div>
+                    </div>
+                `;
+                
+                // Enable download and print buttons
+                document.getElementById('downloadBtn').disabled = false;
+                document.getElementById('printBtn').disabled = false;
+            }
+
+            // Download functionality
+            document.getElementById('downloadBtn').addEventListener('click', function() {
+                alert('Download functionality would be implemented here. This would generate a PDF of the resume.');
+            });
+
+            // Print functionality
+            document.getElementById('printBtn').addEventListener('click', function() {
+                window.print();
+            });
+        });
+    </script>
+
+</body>
+</html> 
